@@ -1,0 +1,160 @@
+/* ============================================
+   Secure Bank Ltd. - Simple stylesheet
+   Colours: purple + amber theme
+   Fonts:   Georgia (headings), Verdana (text)
+   ============================================ */
+
+/* ---------- Page ---------- */
+body {
+  margin: 0;
+  font-family: Verdana, Tahoma, sans-serif;
+  font-size: 15px;
+  color: #2b2b3a;
+  background-color: #f4f1fa;
+}
+
+/* All headings use a serif font */
+h1,
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  background-color: #4a2c82;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  border-bottom: 5px solid #f2a900;
+}
+
+.site-header h1 {
+  margin: 0 0 10px 0;
+  font-size: 32px;
+}
+
+.site-header p {
+  margin: 0;
+  color: #e3d9f5;
+}
+
+/* ---------- Main area ---------- */
+main {
+  width: 90%;
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+/* ---------- Each feature box ---------- */
+.card {
+  background-color: white;
+  border: 1px solid #d6cce8;
+  border-top: 4px solid #4a2c82;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #4a2c82;
+  font-size: 22px;
+}
+
+.hint {
+  color: #6b6480;
+}
+
+/* ---------- Form fields ---------- */
+label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #a99cc4;
+  font-family: Verdana, Tahoma, sans-serif;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+/* ---------- Button ---------- */
+button {
+  background-color: #f2a900;
+  color: #2b2b3a;
+  border: none;
+  padding: 10px 20px;
+  font-family: Verdana, Tahoma, sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d18f00;
+}
+
+/* ---------- Result messages ---------- */
+.result {
+  margin-top: 15px;
+}
+
+.box {
+  background-color: #efe8fb;
+  border-left: 5px solid #4a2c82;
+  padding: 10px;
+}
+
+.box.error {
+  background-color: #fde6e6;
+  border-left: 5px solid #c62828;
+}
+
+.box p {
+  margin: 5px 0;
+}
+
+/* Scope demo output */
+.mono {
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  white-space: pre-wrap;
+}
+
+/* ---------- Tables ---------- */
+.table-wrap {
+  margin-top: 15px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th,
+td {
+  border: 1px solid #d6cce8;
+  padding: 6px;
+  text-align: right;
+}
+
+th {
+  background-color: #4a2c82;
+  color: white;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  text-align: center;
+  color: #6b6480;
+  font-size: 13px;
+  padding: 20px;
+}
