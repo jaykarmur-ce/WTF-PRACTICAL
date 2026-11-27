@@ -1,0 +1,203 @@
+:root {
+    --blue: #1565c0;
+    --blue-dark: #0d47a1;
+    --red: #d32f2f;
+    --text: #263238;
+    --border: #cfd8dc;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    background: linear-gradient(rgba(13, 71, 161, 0.35), rgba(13, 71, 161, 0.35)),
+        url("hospital.webp") center / cover no-repeat fixed;
+    color: var(--text);
+}
+
+.container {
+    max-width: 720px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.content {
+    padding: 24px 30px 30px;
+}
+
+.logo {
+    display: block;
+    width: 120px;
+    margin: 0 auto 10px;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+    color: var(--blue);
+}
+
+.tagline {
+    margin: 4px 0 20px;
+    text-align: center;
+    color: #607d8b;
+    font-size: 14px;
+}
+
+h2 {
+    font-size: 18px;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--blue);
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(21, 101, 192, 0.15);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 70px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+}
+
+.radio-group label,
+label.inline {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+}
+
+.radio-group input,
+label.inline input {
+    width: auto;
+}
+
+label.inline {
+    margin-bottom: 16px;
+}
+
+.counter {
+    display: block;
+    text-align: right;
+    color: #78909c;
+    font-size: 12px;
+}
+
+.error {
+    display: block;
+    color: var(--red);
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+input.invalid,
+select.invalid,
+textarea.invalid {
+    border-color: var(--red);
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    padding: 12px;
+    background: var(--blue);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    flex: 2;
+}
+
+button:hover {
+    background: var(--blue-dark);
+}
+
+button.secondary {
+    flex: 1;
+    background: #eceff1;
+    color: var(--text);
+}
+
+button.secondary:hover {
+    background: #cfd8dc;
+}
+
+.success-message {
+    color: #2e7d32;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.strength {
+    font-size: 13px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+footer {
+    background: var(--blue);
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+}
+
+@media (max-width: 560px) {
+    .row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .content {
+        padding: 20px;
+    }
+}

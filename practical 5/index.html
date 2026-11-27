@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charusat Hospital - Patient Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <div class="content">
+            <img class="logo" src="logo.jpg" alt="Charusat Hospital logo">
+            <h1>Charusat Hospital</h1>
+            <p class="tagline">Caring for you, every day &middot; Emergency: 108</p>
+            <h2>New Patient Registration</h2>
+
+            <form id="registrationForm" novalidate>
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" placeholder="Enter your full name" maxlength="50" required>
+                    <span class="error" id="nameError"></span>
+                </div>
+
+                <div class="row">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" placeholder="example@email.com" maxlength="100" required>
+                        <span class="error" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="mobile">Mobile Number *</label>
+                        <input type="tel" id="mobile" placeholder="10-digit mobile number" maxlength="10" required>
+                        <span class="error" id="mobileError"></span>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="form-group">
+                        <label for="dob">Date of Birth *</label>
+                        <input type="date" id="dob" required>
+                        <span class="error" id="dobError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="bloodGroup">Blood Group *</label>
+                        <select id="bloodGroup" required>
+                            <option value="">-- Select Blood Group --</option>
+                            <option>A+</option>
+                            <option>A-</option>
+                            <option>B+</option>
+                            <option>B-</option>
+                            <option>AB+</option>
+                            <option>AB-</option>
+                            <option>O+</option>
+                            <option>O-</option>
+                        </select>
+                        <span class="error" id="bloodError"></span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender *</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="Male"> Male</label>
+                        <label><input type="radio" name="gender" value="Female"> Female</label>
+                        <label><input type="radio" name="gender" value="Other"> Other</label>
+                    </div>
+                    <span class="error" id="genderError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="department">Department to Visit *</label>
+                    <select id="department" required>
+                        <option value="">-- Select Department --</option>
+                        <option>General Medicine</option>
+                        <option>Cardiology</option>
+                        <option>Orthopedics</option>
+                        <option>Pediatrics</option>
+                        <option>Gynecology</option>
+                        <option>Neurology</option>
+                        <option>Dermatology</option>
+                        <option>Emergency</option>
+                    </select>
+                    <span class="error" id="departmentError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address *</label>
+                    <textarea id="address" placeholder="Enter your address" maxlength="200" required></textarea>
+                    <small class="counter" id="addressCount">0 / 200</small>
+                    <span class="error" id="addressError"></span>
+                </div>
+
+                <div class="row">
+                    <div class="form-group">
+                        <label for="emergencyName">Emergency Contact Name *</label>
+                        <input type="text" id="emergencyName" placeholder="Relative or friend" maxlength="50" required>
+                        <span class="error" id="emergencyNameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="emergencyMobile">Emergency Contact Mobile *</label>
+                        <input type="tel" id="emergencyMobile" placeholder="10-digit mobile number" maxlength="10" required>
+                        <span class="error" id="emergencyMobileError"></span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password *</label>
+                    <input type="password" id="password" placeholder="Enter password" minlength="8" maxlength="30" required>
+                    <div class="strength" id="passwordStrength"></div>
+                    <span class="error" id="passwordError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password *</label>
+                    <input type="password" id="confirmPassword" placeholder="Re-enter password" required>
+                    <span class="error" id="confirmPasswordError"></span>
+                </div>
+
+                <label class="inline"><input type="checkbox" id="showPassword"> Show passwords</label>
+
+                <div class="form-group">
+                    <label for="document">Upload ID Proof (JPG, PNG or PDF, max 5 MB)</label>
+                    <input type="file" id="document" accept=".jpg,.jpeg,.png,.pdf">
+                    <span class="error" id="fileError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label class="inline"><input type="checkbox" id="terms"> I confirm that the information provided is correct.</label>
+                    <span class="error" id="termsError"></span>
+                </div>
+
+                <div class="buttons">
+                    <button type="submit">Register Patient</button>
+                    <button type="reset" class="secondary">Clear</button>
+                </div>
+                <div class="success-message" id="successMessage"></div>
+            </form>
+        </div>
+
+        <footer>
+            Charusat Hospital &middot; 12 Main Road, Your City &middot; Phone: 0123-456789
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
