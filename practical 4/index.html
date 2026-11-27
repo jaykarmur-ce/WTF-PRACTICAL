@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tokri | Everyday Finds</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1 id="storeTitle">Tokri</h1>
+    <nav>
+        <ul id="navigation">
+            <li>Home</li>
+            <li>Shop</li>
+            <li>Deals</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+    <div class="header-buttons">
+        <button id="themeBtn">Dark Mode</button>
+        <button id="cartBtn">Bag (<span id="cartCount">0</span>)</button>
+    </div>
+</header>
+
+<div class="menu-wrap">
+    <button id="menuBtn">☰ Show Menu</button>
+    <ul id="menuItems">
+        <li>Electronics</li>
+        <li>Fashion</li>
+        <li>Home &amp; Kitchen</li>
+        <li>Accessories</li>
+    </ul>
+</div>
+
+<section class="hero">
+    <h2 id="welcomeText">Hello from Tokri</h2>
+    <p id="description">Small shop, good stuff, fair prices.</p>
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Looking for something? Try 'watch'">
+        <div id="searchMessage" class="message"></div>
+    </div>
+</section>
+
+<section class="products">
+    <h2>This Week's Picks</h2>
+    <div id="productContainer">
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=500" alt="Sneakers">
+            <h3>Running Sneakers</h3>
+            <p class="price">₹2,299</p>
+            <button class="addCart">Add to Bag</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=500" alt="Watch">
+            <h3>Classic Wrist Watch</h3>
+            <p class="price">₹3,499</p>
+            <button class="addCart">Add to Bag</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=500" alt="Headphones">
+            <h3>Studio Headphones</h3>
+            <p class="price">₹1,799</p>
+            <button class="addCart">Add to Bag</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500" alt="Sunglasses">
+            <h3>Sunglasses</h3>
+            <p class="price">₹899</p>
+            <button class="addCart">Add to Bag</button>
+        </div>
+    </div>
+</section>
+
+<section class="contact-section">
+    <h2>Tell Us What You Think</h2>
+    <form id="feedbackForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com">
+
+        <label for="category">What did you buy?</label>
+        <select id="category">
+            <option value="">-- choose one --</option>
+            <option value="electronics">Electronics</option>
+            <option value="fashion">Fashion</option>
+            <option value="accessories">Accessories</option>
+        </select>
+
+        <button type="submit">Send</button>
+        <div id="formMessage"></div>
+    </form>
+</section>
+
+<div id="imagePreview">
+    <span id="closePreview">&times;</span>
+    <img id="previewImage" src="" alt="Product preview">
+</div>
+
+<footer>
+    <p>Tokri &copy; 2026 &middot; made for WT practical 4</p>
+</footer>
+
+</body>
+</html>
