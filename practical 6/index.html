@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Safarnama Holidays</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="#home" class="brand">
+            Safarnama<span>holidays</span>
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#packages">Trips</a>
+            <a href="#preferences">Your pick</a>
+        </nav>
+
+        <button id="themeBtn" class="ghost">Dark mode</button>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="hero">
+
+            <div class="hero-text">
+                <p class="eyebrow">Small-group trips from India</p>
+
+                <h2>Pack light.<br>We'll sort the rest.</h2>
+
+                <p id="offer">
+                    Checking this week's deals...
+                </p>
+
+                <button onclick="startJourney()">
+                    Plan my trip
+                </button>
+
+                <p id="welcome"></p>
+            </div>
+
+        </section>
+
+
+        <!-- Packages Section -->
+        <section id="packages">
+
+            <h2>Where to next?</h2>
+            <p class="section-note">Prices are per person, flights from Mumbai or Delhi included.</p>
+
+            <div id="loading">
+                Fetching trips...
+            </div>
+
+            <div id="packageContainer"></div>
+
+            <p id="error"></p>
+
+        </section>
+
+
+        <!-- Preferences -->
+        <section id="preferences">
+
+            <h2>Your pick</h2>
+
+            <label for="destination">
+                Which place are you leaning towards?
+            </label>
+
+            <select id="destination">
+
+                <option value="">
+                    Choose a destination
+                </option>
+
+                <option value="Paris">
+                    Paris
+                </option>
+
+                <option value="Dubai">
+                    Dubai
+                </option>
+
+                <option value="Bali">
+                    Bali
+                </option>
+
+                <option value="Switzerland">
+                    Switzerland
+                </option>
+
+            </select>
+
+            <button onclick="savePreference()">
+                Save
+            </button>
+
+            <p id="savedMessage"></p>
+
+            <p id="sessionInfo"></p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>&copy; 2026 Safarnama Holidays &middot; Pune, Maharashtra</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
